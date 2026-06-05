@@ -74,3 +74,5 @@ A suite of open-source extensions that bring AI into the Magento admin and store
 </p>
 
 <p align="center"><i>Building intelligent solutions for e-commerce — one module at a time.</i></p>
+
+<!-- profile -->
